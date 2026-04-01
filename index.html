@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>JSQuiz</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta charset="UTF-8">
+        <link rel="stylesheet" href="style.css">
+
+    </head>
+
+    <body>
+        <div id="application">
+            <h1>JSQuiz</h1>
+            <section id="player-selection" class="page active">
+                <h2>Please select players</h2>
+                <div id="player-btns" class="btn-grid">
+                    <button class="btn active">1</button>
+                    <button class="btn">2</button>
+                    <button class="btn">3</button>
+                    <button class="btn">4</button>
+                </div>
+                <button id ="next-btn" class="controls">Next</button>
+            </section>
+
+            <section id="quiz-settings" class="page">
+                <h2>Quiz Settings</h2>
+                
+                <div id="settings">
+                <label for="subjects">Subjects:</label>
+                <select name="subjects" id="subjects" required>
+                    <option value="HTML">HTML</option>
+                    <option value="CSS">CSS</option>
+                    <option value="JavaScript">JavaScript</option>
+                    <option value="Mixed">Mixed</option>
+                </select>
+
+                <label for="difficulty">Difficulty (questions per player):</label>
+                <select name="difficulty" id="difficulty" required>
+                    <option value= 3>Easy (3 questions)</option>
+                    <option value= 4>Medium (4 questions)</option>
+                    <option value= 5>Hard (5 questions)</option>
+                </select>
+                </div>
+
+                <button id = back-btn class="controls">Back</button>
+                <button id = start-btn class="controls">Start</button>
+            </section>
+            
+            <section id="quiz" class="page">
+                <h2 id="player-turn">It's <span id="player-name">player X</span>'s turn</h2>
+                <div id="timer">Time left: <span id="time-display">30</span> seconds</div>
+                <div id="question">Question</div>
+                <div id="answer-btns" class="btn-grid">
+                    <button class="btn">Answer 1</button>
+                    <button class="btn">Answer 2</button>
+                    <button class="btn">Answer 3</button>
+                    <button class="btn">Answer 4</button>
+                </div>
+                <button id="submit-btn" class="controls">Submit</button>
+            </section>
+
+            <section id="results" class="page">
+                <h2><span>Player X</span> is the Winner!</h2>
+                <div id="scoreboard-container">
+                    <table id="scoreboard">
+                        <tbody>
+
+                        </tbody>
+                    </table>
+                </div>
+                <button id="new-game-btn" class="controls">New game</button>
+                <button id="review-btn" class="controls">Review</button>
+            </section>
+
+            <section id="review" class = "page">
+                <h2>Review Answers</h2>
+                <div id="review-container">
+                    <table id="review-table">
+                        <tbody>
+
+                        </tbody>
+                    </table>
+                </div>
+                <button id="back-to-results-btn" class="controls">Results</button>
+            </section>
+        </div>
+
+        <script src="app.js"></script>
+    </body>
+</html>

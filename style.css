@@ -1,0 +1,111 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    border-radius: 10px;
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: gray;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100vw;
+    height: 100vh;
+    font-size: 32px;
+}
+
+#application {
+    background-color: white;
+    align-items: center;
+    justify-content: center;
+    width: 70%;
+    max-width: 80%;
+    border: 2px solid black;
+    padding: 20px;
+}
+
+#application h1 {
+    align-content: center;
+    text-align: center;
+    margin: 10px 0;
+    padding: 5px;
+}
+
+#application h2 {
+    align-content: center;
+    text-align: center;
+    margin: 10px 0;
+    padding: 5px;
+}
+
+#player-turn {
+    text-align: center;
+    margin: 10px 0;
+    padding: 5px;
+}
+
+#settings {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 10px;
+}
+
+select {
+    padding: 10px;
+    font-size: 24px;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.btn-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(2, 1fr); 
+    gap: 10px;
+    margin: 10px;
+    min-height: 250px;
+}
+
+.controls {
+    margin: 10px 0;
+}
+
+section.page {
+    display: none;
+}
+
+section.page.active {
+    display: block;
+}
+
+button.active {
+    outline: 1px solid black;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: center;
+}
+
+#review-container {
+    max-height: 400px;
+    overflow-y: auto;
+    margin-top: 20px;
+}
